@@ -27,4 +27,4 @@ A print-ready **A4 desk tent calendar** for 2027, generated entirely with AI (Re
 
 ## License
 
-No license file included. All rights reserved by the author.
+[MIT License](LICENSE) — free to use, modify, and distribute.
